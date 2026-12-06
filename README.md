@@ -33,12 +33,12 @@ const emanuele = {
 
 <!-- YOUTUBE:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=FTizhieW6rk" title="3D-Printing Starship Rocket Lamp"><img src="assets/videos/FTizhieW6rk-1548da60.svg" width="32%" alt="3D-Printing Starship Rocket Lamp" /></a>
+<a href="https://www.youtube.com/watch?v=uRDJoLweXqA" title="3D-Printing Starship Rocket Lamp"><img src="assets/videos/uRDJoLweXqA-1548da60.svg" width="32%" alt="3D-Printing Starship Rocket Lamp" /></a>
 <a href="https://www.youtube.com/watch?v=s3I3fowMpR8" title="3D-Printing Santa's Chimney Advent Calendar"><img src="assets/videos/s3I3fowMpR8-dc1786d0.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar" /></a>
 <a href="https://www.youtube.com/watch?v=sGTq9oJeBl0" title="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅"><img src="assets/videos/sGTq9oJeBl0-47dafe2b.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅" /></a>
 <a href="https://www.youtube.com/watch?v=XmxLMYnBtiM" title="3D-Printing Animated Santa's Workshop Diorama"><img src="assets/videos/XmxLMYnBtiM-5ac97374.svg" width="32%" alt="3D-Printing Animated Santa's Workshop Diorama" /></a>
 <a href="https://www.youtube.com/watch?v=pzDiji6TK0Q" title="3D-Printing Santa's Workshop – Assembly Animation 🎅"><img src="assets/videos/pzDiji6TK0Q-6ba12148.svg" width="32%" alt="3D-Printing Santa's Workshop – Assembly Animation 🎅" /></a>
-<a href="https://www.youtube.com/watch?v=425NOxXyOL4" title="3D-Printing Flexi Snowflake"><img src="assets/videos/425NOxXyOL4-6120cdb6.svg" width="32%" alt="3D-Printing Flexi Snowflake" /></a>
-<a href="https://www.youtube.com/watch?v=e2BgM6dzuwM" title="3D-Printing Christmas Gift Box"><img src="assets/videos/e2BgM6dzuwM-cdd0d10f.svg" width="32%" alt="3D-Printing Christmas Gift Box" /></a>
 </p>
 <!-- YOUTUBE:END -->
 
@@ -47,7 +47,7 @@ const emanuele = {
 I run **Teslers.it**, an Italian news site about Tesla and electric vehicles.
 
 <!-- TESLERS:START -->
-<p align="center"><a href="https://www.teslers.it/15861/tesla-germania-immatricolazioni-novembre-2026-byd" title="Tesla in Germania triplica le immatricolazioni a novembre, ma la sfida con BYD per il 2026 si complica"><img src="assets/teslers/15861-e236d942.svg" width="33%" alt="Tesla in Germania triplica le immatricolazioni a novembre, ma la sfida con BYD per il 2026 si complica" /></a><a href="https://www.teslers.it/15848/tesla-cybercab-nhtsa-regole-auto-senza-volante-esame-guida" title="Auto senza volante né pedali, gli USA stanno per riscrivere le regole: cosa cambia per il Tesla Cybercab (e l’esame di guida per l’AI)"><img src="assets/teslers/15848-54b2a28e.svg" width="33%" alt="Auto senza volante né pedali, gli USA stanno per riscrivere le regole: cosa cambia per il Tesla Cybercab (e l’esame di guida per l’AI)" /></a><a href="https://www.teslers.it/15837/tesla-cybertruck-2027-raggio-sterzata-model-y" title="Tesla Cybertruck, l’ultimo upgrade prima dello stop lo fa girare meglio di una Model Y: ma non per tutti"><img src="assets/teslers/15837-2229f0db.svg" width="33%" alt="Tesla Cybertruck, l’ultimo upgrade prima dello stop lo fa girare meglio di una Model Y: ma non per tutti" /></a></p>
+<p align="center"><a href="https://www.teslers.it/15413/tesla-ai4-5-ram-ridotta-computer-fsd" title="Tesla avrebbe cancellato il computer FSD AI4.5: le auto restano su AI4, AI5 ancora lontano"><img src="assets/teslers/15413-50ed7660.svg" width="33%" alt="Tesla avrebbe cancellato il computer FSD AI4.5: le auto restano su AI4, AI5 ancora lontano" /></a><a href="https://www.teslers.it/15884/tesla-fsd-musk-abbonati-approvazione-europa-cina" title="Tesla FSD, Musk svela quanti lo pagano davvero e fissa una scadenza per l’Europa: cosa può succedere entro dicembre"><img src="assets/teslers/15884-26a9ccff.svg" width="33%" alt="Tesla FSD, Musk svela quanti lo pagano davvero e fissa una scadenza per l’Europa: cosa può succedere entro dicembre" /></a><a href="https://www.teslers.it/15861/tesla-germania-immatricolazioni-novembre-2026-byd" title="Tesla in Germania triplica le immatricolazioni a novembre, ma la sfida con BYD per il 2026 si complica"><img src="assets/teslers/15861-e236d942.svg" width="33%" alt="Tesla in Germania triplica le immatricolazioni a novembre, ma la sfida con BYD per il 2026 si complica" /></a></p>
 <!-- TESLERS:END -->
 
 ### 🛠️ Projects
