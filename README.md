@@ -33,12 +33,12 @@ const emanuele = {
 
 <!-- YOUTUBE:START -->
 <p align="center">
-<a href="https://www.youtube.com/watch?v=FTizhieW6rk" title="3D-Printing Starship Rocket Lamp"><img src="assets/videos/FTizhieW6rk-1548da60.svg" width="32%" alt="3D-Printing Starship Rocket Lamp" /></a>
 <a href="https://www.youtube.com/watch?v=uRDJoLweXqA" title="3D-Printing Starship Rocket Lamp"><img src="assets/videos/uRDJoLweXqA-1548da60.svg" width="32%" alt="3D-Printing Starship Rocket Lamp" /></a>
 <a href="https://www.youtube.com/watch?v=s3I3fowMpR8" title="3D-Printing Santa's Chimney Advent Calendar"><img src="assets/videos/s3I3fowMpR8-dc1786d0.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar" /></a>
 <a href="https://www.youtube.com/watch?v=sGTq9oJeBl0" title="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅"><img src="assets/videos/sGTq9oJeBl0-47dafe2b.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅" /></a>
 <a href="https://www.youtube.com/watch?v=XmxLMYnBtiM" title="3D-Printing Animated Santa's Workshop Diorama"><img src="assets/videos/XmxLMYnBtiM-5ac97374.svg" width="32%" alt="3D-Printing Animated Santa's Workshop Diorama" /></a>
 <a href="https://www.youtube.com/watch?v=pzDiji6TK0Q" title="3D-Printing Santa's Workshop – Assembly Animation 🎅"><img src="assets/videos/pzDiji6TK0Q-6ba12148.svg" width="32%" alt="3D-Printing Santa's Workshop – Assembly Animation 🎅" /></a>
+<a href="https://www.youtube.com/watch?v=425NOxXyOL4" title="3D-Printing Flexi Snowflake"><img src="assets/videos/425NOxXyOL4-6120cdb6.svg" width="32%" alt="3D-Printing Flexi Snowflake" /></a>
 </p>
 <!-- YOUTUBE:END -->
 
@@ -47,7 +47,7 @@ const emanuele = {
 I run **Teslers.it**, an Italian news site about Tesla and electric vehicles.
 
 <!-- TESLERS:START -->
-<p align="center"><a href="https://www.teslers.it/15894/tesla-diner-mobile-robovan-supercharger" title="Tesla Diner su ruote: la cucina che somiglia al Robovan arriverà in alcuni Supercharger"><img src="assets/teslers/15894-656d9cd2.svg" width="33%" alt="Tesla Diner su ruote: la cucina che somiglia al Robovan arriverà in alcuni Supercharger" /></a><a href="https://www.teslers.it/14349/tesla-optimus-produzione-fremont-demo-ai5" title="Tesla avvia ufficialmente la produzione di Optimus a Fremont: demo in arrivo, ma i primi robot ai clienti solo a fine 2027"><img src="assets/teslers/14349-fe998c9e.svg" width="33%" alt="Tesla avvia ufficialmente la produzione di Optimus a Fremont: demo in arrivo, ma i primi robot ai clienti solo a fine 2027" /></a><a href="https://www.teslers.it/15887/tesla-app-store-musk-proiezione-smartphone-laptop-schermo" title="Tesla, niente App Store sul paddone: Musk svela l’alternativa per portare in auto le app di smartphone e laptop"><img src="assets/teslers/15887-98245d22.svg" width="33%" alt="Tesla, niente App Store sul paddone: Musk svela l’alternativa per portare in auto le app di smartphone e laptop" /></a></p>
+<p align="center"><a href="https://www.teslers.it/15912/tesla-cybertruck-musk-assemblea-azionisti-produzione-cybercab" title="Tesla Cybertruck, Musk davanti agli azionisti lascia una porta aperta: ma il Cybercab renderebbe dieci volte tanto"><img src="assets/teslers/15912-7945bb9a.svg" width="33%" alt="Tesla Cybertruck, Musk davanti agli azionisti lascia una porta aperta: ma il Cybercab renderebbe dieci volte tanto" /></a><a href="https://www.teslers.it/16052/tesla-spacex-fusione-saltata-trattative-chiuse" title="Tesla e SpaceX, salta la fusione: il documento ufficiale spiega dove si è rotto l’accordo e cosa resta in piedi"><img src="assets/teslers/16052-36dd34b2.svg" width="33%" alt="Tesla e SpaceX, salta la fusione: il documento ufficiale spiega dove si è rotto l’accordo e cosa resta in piedi" /></a><a href="https://www.teslers.it/15905/tesla-robotaxi-las-vegas-phoenix-jacksonville-prossime-citta" title="Tesla Robotaxi, davanti agli azionisti arrivano le prossime tre città: ma su un punto Tesla resta in silenzio"><img src="assets/teslers/15905-9fdae1ba.svg" width="33%" alt="Tesla Robotaxi, davanti agli azionisti arrivano le prossime tre città: ma su un punto Tesla resta in silenzio" /></a></p>
 <!-- TESLERS:END -->
 
 ### 🛠️ Projects
