@@ -27,22 +27,13 @@ jobs:
         with:
           node-version: 20
 
-      - name: Latest videos + stats cards
+      - name: Latest videos, stats card + printed contribution graph
         run: node scripts/update.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg
-            dist/snake-dark.svg?palette=github-dark
-
       - name: Commit changes
         run: |
-          cp dist/snake-light.svg dist/snake-dark.svg assets/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md assets/

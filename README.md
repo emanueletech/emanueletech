@@ -128,8 +128,8 @@ I run **Teslers.it**, an Italian news site about Tesla and electric vehicles.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg" />
-    <img src="assets/snake-light.svg" alt="Contribution snake" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/print-graph-dark.svg" />
+    <img src="assets/print-graph-light.svg" alt="My GitHub contributions of the last year, 3D printed layer by layer" width="100%" />
   </picture>
 </p>
 

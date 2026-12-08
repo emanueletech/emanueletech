@@ -2,6 +2,7 @@
 // Runs in GitHub Actions (Node 20+, global fetch). No third-party services.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, unlinkSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { printGraphSvg, daysFromCalendar } from './print-graph.mjs';
 
 // File names carry a hash of the content: GitHub's image proxy caches by URL, so a changed card
 // (new comment count, restyle) must get a new URL to show up.
@@ -349,9 +350,24 @@ async function updateStats() {
   console.log('stats:', JSON.stringify({ ...s, langs: s.langs.map((l) => l.name) }));
 }
 
+async function updatePrintGraph() {
+  if (!token) { console.log('no GITHUB_TOKEN: skipping print graph'); return; }
+  const d = await gql(`{
+    user(login: "${USER}") {
+      contributionsCollection { contributionCalendar { totalContributions
+        weeks { contributionDays { date contributionLevel } } } }
+    }
+  }`);
+  const cal = d.user.contributionsCollection.contributionCalendar;
+  const days = daysFromCalendar(cal);
+  mkdirSync('assets', { recursive: true });
+  for (const theme of ['dark', 'light']) writeFileSync(`assets/print-graph-${theme}.svg`, printGraphSvg(days, cal.totalContributions, theme));
+  console.log('print graph:', days.length, 'days,', cal.totalContributions, 'contributions');
+}
+
 if (process.argv[1] && process.argv[1].endsWith('update.mjs')) {
   // Each part fails independently so one broken source never blocks the other.
-  const jobs = [['videos', updateVideos], ['teslers', updateTeslers], ['teslers-badge', updateTeslersBadge], ['stats', updateStats]];
+  const jobs = [['videos', updateVideos], ['teslers', updateTeslers], ['teslers-badge', updateTeslersBadge], ['stats', updateStats], ['print-graph', updatePrintGraph]];
   let failed = 0;
   for (const [name, fn] of jobs) {
     try { await fn(); } catch (e) { failed++; console.error(`${name} failed:`, e.message); }
