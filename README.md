@@ -18,7 +18,7 @@
 
 ---
 
-Hi, I'm **Emanuele** 👋 I make 3D printing content as **Emanuele Tech** (~70K followers on Instagram, YouTube and TikTok, 90+ brand collaborations) and I write about tech and EVs for **[iSpazio](https://www.ispazio.net)** and **[Teslers.it](https://www.teslers.it)**.
+Hi, I'm **Emanuele** 👋 I make 3D printing content as **Emanuele Tech** (~70K followers on Instagram, YouTube and TikTok, 90+ brand collaborations) and I write about tech and EVs for **iSpazio** and **Teslers.it**.
 Here I publish the tools I build for my own workflow: if they help me, they'll probably help other makers too.
 
 ```js
@@ -43,11 +43,13 @@ A free desktop app that reads your sliced `.3mf` files and tells you what a prin
 
 | | How you can help | Where |
 |---|---|---|
-| 🖨️ | Add your printer, or fix its wattage with a real smart-plug reading | [`data/printers/`](https://github.com/emanueletech/3d-print-cost/tree/main/data/printers) |
-| 🧵 | Add a filament brand and its price | [`data/filaments/`](https://github.com/emanueletech/3d-print-cost/tree/main/data/filaments) |
-| 🌍 | Translate the app into your language | [`data/i18n/`](https://github.com/emanueletech/3d-print-cost/tree/main/data/i18n) |
+| 🖨️ | Add your printer, or fix its wattage with a real smart-plug reading | `data/printers/` |
+| 🧵 | Add a filament brand and its price | `data/filaments/` |
+| 🌍 | Translate the app into your language | `data/i18n/` |
 
-Every contributor is credited by name in the app and **gets the Pro version for free**. Start from the [contributing guide](https://github.com/emanueletech/3d-print-cost/blob/main/CONTRIBUTING.md).
+Every contributor is credited by name in the app and **gets the Pro version for free**.
+
+<a href="https://github.com/emanueletech/3d-print-cost/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributing_guide-00AE42?style=for-the-badge&logo=github&logoColor=white" alt="Contributing guide" /></a> <a href="https://github.com/emanueletech/3d-print-cost/releases/latest"><img src="https://img.shields.io/badge/Download-181717?style=for-the-badge&logo=github&logoColor=white" alt="Download" /></a>
 
 ### 🛠️ Projects
 
@@ -57,17 +59,17 @@ Every contributor is credited by name in the app and **gets the Pro version for 
 ![Stars](https://img.shields.io/github/stars/emanueletech/telegram-ai-secretary?style=flat-square&color=00AE42) ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Voice](https://img.shields.io/badge/voice-on--device-2EE66B?style=flat-square)<br/>
 Answers your Telegram DMs in your name while you're busy: it knows your business, replies in the sender's language and tone, transcribes voice notes on your own machine and forwards you the chats that need a human. One Docker container on a NAS or VPS.
 
-**yoink — Telegram media bot** &nbsp;<a href="https://t.me/yoinkvideobot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a><br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Closed source](https://img.shields.io/badge/source-closed-555?style=flat-square)<br/>
+**yoink — Telegram media bot**<br/>
+<a href="https://t.me/yoinkvideobot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Closed source](https://img.shields.io/badge/source-closed-555?style=flat-square)<br/>
 Send a social link, get the video back ready for your iPhone camera roll: 1,700+ sites, automatic H.264, quality picker, albums and carousels. Self-hosted on a NAS.
 
-**Telegram feature proposals** — [post insights](https://github.com/emanueletech/telegram-post-insights) · [channel workspace](https://github.com/emanueletech/telegram-channel-workspace)<br/>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Telegram Web A](https://img.shields.io/badge/Telegram_Web_A-fork-26A5E4?style=flat-square&logo=telegram&logoColor=white)<br/>
-Two ideas for channel admins with working code on a [Telegram Web A fork](https://github.com/emanueletech/telegram-tt): link clicks and click-through rate under every post, and a shared board and calendar for drafts with comments and change history.
+**Telegram feature proposals**<br/>
+<a href="https://github.com/emanueletech/telegram-post-insights"><img src="https://img.shields.io/badge/Post_insights-181717?style=flat-square&logo=github&logoColor=white" alt="Post insights" /></a> <a href="https://github.com/emanueletech/telegram-channel-workspace"><img src="https://img.shields.io/badge/Channel_workspace-181717?style=flat-square&logo=github&logoColor=white" alt="Channel workspace" /></a> <a href="https://github.com/emanueletech/telegram-tt"><img src="https://img.shields.io/badge/Telegram_Web_A-fork-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Web A fork" /></a> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)<br/>
+Two ideas for channel admins with working code on a Telegram Web A fork: link clicks and click-through rate under every post, and a shared board and calendar for drafts with comments and change history.
 
 #### 🖨️ For makers
 
-**[3d-print-cost](https://github.com/emanueletech/3d-print-cost)** — the real cost of every 3D print ([see above](#-looking-for-contributors-3d-print-cost))<br/>
+**[3d-print-cost](https://github.com/emanueletech/3d-print-cost)** — the real cost of every 3D print<br/>
 ![Stars](https://img.shields.io/github/stars/emanueletech/3d-print-cost?style=flat-square&color=00AE42) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
 
 **[makerpulse](https://github.com/emanueletech/makerpulse)** — browser extension for MakerWorld creators<br/>
