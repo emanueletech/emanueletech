@@ -4,7 +4,7 @@
 </picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00AE42&center=true&vCenter=true&width=640&lines=3D+printing+creator+from+Rome;Building+open-source+tools+for+makers;Telegram+bots+%26+automation" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00AE42&center=true&vCenter=true&width=640&lines=3D+printing+creator+from+Rome;Open-source+tools+for+makers;Telegram+bots+%26+automation;Tech+writer+for+iSpazio+%26+Teslers.it" alt="Typing intro" />
 </p>
 
 <p align="center">
@@ -18,16 +18,75 @@
 
 ---
 
+Hi, I'm **Emanuele** 👋 I make 3D printing content as **Emanuele Tech** (~70K followers on Instagram, YouTube and TikTok, 90+ brand collaborations) and I write about tech and EVs for **[iSpazio](https://www.ispazio.net)** and **[Teslers.it](https://www.teslers.it)**.
+Here I publish the tools I build for my own workflow: if they help me, they'll probably help other makers too.
+
 ```js
 const emanuele = {
   brand:    "Emanuele Tech",
   based:    "Rome, Italy 🇮🇹",
-  topics:   ["3D printing", "AI", "EVs"],
-  building: ["maker tools", "Telegram bots", "games"],
+  topics:   ["3D printing", "digital & AI", "EVs"],
+  building: ["open-source maker tools", "Telegram bots", "3D-printed automata"],
   printing: "Bambu Lab · MakerWorld creator",
-  editor:   "teslers.it",
+  writing:  ["iSpazio", "Teslers.it"],
+  collabs:  "emanuele_esposito@me.com",
 };
 ```
+
+### 🙌 Looking for contributors: [3D Print Cost](https://github.com/emanueletech/3d-print-cost)
+
+<a href="https://github.com/emanueletech/3d-print-cost/releases/latest"><img src="https://img.shields.io/github/v/release/emanueletech/3d-print-cost?style=flat-square&color=00AE42&label=latest" alt="Latest release" /></a> <a href="https://github.com/emanueletech/3d-print-cost/releases"><img src="https://img.shields.io/github/downloads/emanueletech/3d-print-cost/total?style=flat-square&color=00AE42" alt="Downloads" /></a> ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) <a href="https://github.com/emanueletech/3d-print-cost/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22"><img src="https://img.shields.io/github/issues/emanueletech/3d-print-cost/help%20wanted?style=flat-square&color=FF5A1F&label=help%20wanted" alt="Help wanted" /></a>
+
+A free desktop app that reads your sliced `.3mf` files and tells you what a print **really** costs: material per color, electricity, machine wear, failures, plus PDF quotes for your customers. Now on Windows, macOS **and Linux**.
+
+**No coding and no git needed** — you can help straight from your browser:
+
+| | How you can help | Where |
+|---|---|---|
+| 🖨️ | Add your printer, or fix its wattage with a real smart-plug reading | [`data/printers/`](https://github.com/emanueletech/3d-print-cost/tree/main/data/printers) |
+| 🧵 | Add a filament brand and its price | [`data/filaments/`](https://github.com/emanueletech/3d-print-cost/tree/main/data/filaments) |
+| 🌍 | Translate the app into your language | [`data/i18n/`](https://github.com/emanueletech/3d-print-cost/tree/main/data/i18n) |
+
+Every contributor is credited by name in the app and **gets the Pro version for free**. Start from the [contributing guide](https://github.com/emanueletech/3d-print-cost/blob/main/CONTRIBUTING.md).
+
+### 🛠️ Projects
+
+#### 🤖 Telegram & automation
+
+**[telegram-ai-secretary](https://github.com/emanueletech/telegram-ai-secretary)** — AI secretary for Telegram<br/>
+![Stars](https://img.shields.io/github/stars/emanueletech/telegram-ai-secretary?style=flat-square&color=00AE42) ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Voice](https://img.shields.io/badge/voice-on--device-2EE66B?style=flat-square)<br/>
+Answers your Telegram DMs in your name while you're busy: it knows your business, replies in the sender's language and tone, transcribes voice notes on your own machine and forwards you the chats that need a human. One Docker container on a NAS or VPS.
+
+**yoink — Telegram media bot** &nbsp;<a href="https://t.me/yoinkvideobot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a><br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Closed source](https://img.shields.io/badge/source-closed-555?style=flat-square)<br/>
+Send a social link, get the video back ready for your iPhone camera roll: 1,700+ sites, automatic H.264, quality picker, albums and carousels. Self-hosted on a NAS.
+
+**Telegram feature proposals** — [post insights](https://github.com/emanueletech/telegram-post-insights) · [channel workspace](https://github.com/emanueletech/telegram-channel-workspace)<br/>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Telegram Web A](https://img.shields.io/badge/Telegram_Web_A-fork-26A5E4?style=flat-square&logo=telegram&logoColor=white)<br/>
+Two ideas for channel admins with working code on a [Telegram Web A fork](https://github.com/emanueletech/telegram-tt): link clicks and click-through rate under every post, and a shared board and calendar for drafts with comments and change history.
+
+#### 🖨️ For makers
+
+**[3d-print-cost](https://github.com/emanueletech/3d-print-cost)** — the real cost of every 3D print ([see above](#-looking-for-contributors-3d-print-cost))<br/>
+![Stars](https://img.shields.io/github/stars/emanueletech/3d-print-cost?style=flat-square&color=00AE42) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
+
+**[makerpulse](https://github.com/emanueletech/makerpulse)** — browser extension for MakerWorld creators<br/>
+![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![Edge](https://img.shields.io/badge/Edge-0078D7?style=flat-square&logo=microsoftedge&logoColor=white) ![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white)<br/>
+Stats, points, gift cards, replies from one inbox, review filters and trends.
+
+**[santas-workshop](https://github.com/emanueletech/santas-workshop)** 🎄 — a 3D-printed diorama that runs by itself<br/>
+![MicroPython](https://img.shields.io/badge/MicroPython-2B2728?style=flat-square&logo=micropython&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white) ![CyberBrick](https://img.shields.io/badge/Bambu_Lab-CyberBrick-00AE42?style=flat-square)<br/>
+The tree lights up, the gift ring turns and the elf delivers the gifts. Assembly guide in English and Italian.
+
+**[layer-shift](https://github.com/emanueletech/layer-shift)** 🎮 — my GitHub Game Off 2026 entry<br/>
+![Phaser](https://img.shields.io/badge/Phaser_3-8B5CF6?style=flat-square) ![Game Off](https://img.shields.io/badge/GitHub_Game_Off-2026-181717?style=flat-square&logo=github)<br/>
+Night shift at the print farm: fix every 3D-printed layer using only the Shift keys.
+
+#### 🖥️ Desk setup
+
+**[xbox-mac](https://github.com/emanueletech/xbox-mac)** — one monitor, a Mac and an Xbox<br/>
+![Swift](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white) ![DDC](https://img.shields.io/badge/DDC%2FCI-555?style=flat-square)<br/>
+One click to split a Philips 499P9H ultrawide between a Mac and an Xbox, give it back, and turn the console on.
 
 ### 📺 Latest videos
 
@@ -49,33 +108,6 @@ I run **Teslers.it**, an Italian news site about Tesla and electric vehicles.
 <!-- TESLERS:START -->
 <p align="center"><a href="https://www.teslers.it/15923/tesla-terafab-primo-chip-test-giugno-2027" title="Tesla Terafab, svelata la tabella di marcia: quando arriverà il primo chip made in Texas e quanto sarà grande la fabbrica"><img src="assets/teslers/15923-f67cad70.svg" width="33%" alt="Tesla Terafab, svelata la tabella di marcia: quando arriverà il primo chip made in Texas e quanto sarà grande la fabbrica" /></a><a href="https://www.teslers.it/15914/tesla-roadster-founders-series-250000-dollari-thrust-2028" title="Tesla Roadster Founders Series, Musk promette le consegne nel 2028: ma su una domanda da 250.000 dollari ammette di non avere la risposta"><img src="assets/teslers/15914-543cc277.svg" width="33%" alt="Tesla Roadster Founders Series, Musk promette le consegne nel 2028: ma su una domanda da 250.000 dollari ammette di non avere la risposta" /></a><a href="https://www.teslers.it/15912/tesla-cybertruck-musk-assemblea-azionisti-produzione-cybercab" title="Tesla Cybertruck, Musk davanti agli azionisti lascia una porta aperta: ma il Cybercab renderebbe dieci volte tanto"><img src="assets/teslers/15912-7945bb9a.svg" width="33%" alt="Tesla Cybertruck, Musk davanti agli azionisti lascia una porta aperta: ma il Cybercab renderebbe dieci volte tanto" /></a></p>
 <!-- TESLERS:END -->
-
-### 🛠️ Projects
-
-#### 🤖 [telegram-ai-secretary](https://github.com/emanueletech/telegram-ai-secretary) — AI secretary for Telegram
-![Stars](https://img.shields.io/github/stars/emanueletech/telegram-ai-secretary?style=flat-square&color=00AE42) ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Telegram](https://img.shields.io/badge/Chat_Automation-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Voice](https://img.shields.io/badge/voice-on--device-2EE66B?style=flat-square)
-
-Answers your Telegram DMs in your name while you're busy: an AI that knows your business, replies in the sender's language and tone, transcribes voice notes on your own machine, and forwards you the chats that need a human. Control panel inside Telegram, one Docker container on a NAS or VPS.
-
-#### 🧮 [3d-print-cost](https://github.com/emanueletech/3d-print-cost)
-![Stars](https://img.shields.io/github/stars/emanueletech/3d-print-cost?style=flat-square&color=00AE42) ![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white) ![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows11&logoColor=white) ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-
-Desktop app that reads your `.3mf` files and gives you print time, filament use and the **real cost** of every 3D print.
-
-#### 📊 [makerpulse](https://github.com/emanueletech/makerpulse)
-![Chrome](https://img.shields.io/badge/Chrome-4285F4?style=flat-square&logo=googlechrome&logoColor=white) ![Edge](https://img.shields.io/badge/Edge-0078D7?style=flat-square&logo=microsoftedge&logoColor=white) ![Firefox](https://img.shields.io/badge/Firefox-FF7139?style=flat-square&logo=firefoxbrowser&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-Browser extension for MakerWorld creators: stats, points, gift cards, replies from one inbox, review filters and trends.
-
-#### 🎬 yoink — Telegram media bot &nbsp; <a href="https://t.me/yoinkvideobot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![yt-dlp](https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![Closed source](https://img.shields.io/badge/source-closed-555?style=flat-square)
-
-Send a social link, get the video back ready to save to your iPhone camera roll. 1,700+ supported sites, automatic H.264 transcoding, quality picker, photo albums and carousels, Telegram Stars credits. Self-hosted on a NAS.
-
-#### 🎮 [layer-shift](https://github.com/emanueletech/layer-shift)
-![Phaser](https://img.shields.io/badge/Phaser_3-8B5CF6?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![Game Off](https://img.shields.io/badge/GitHub_Game_Off-2026-181717?style=flat-square&logo=github)
-
-My GitHub Game Off 2026 entry (theme: SHIFT): night shift at the print farm, where you fix every 3D-printed layer using only the Shift keys.
 
 ### 🧰 Tech stack
 
