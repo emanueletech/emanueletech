@@ -1,11 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-print-dark.svg" />
-  <img src="assets/banner-print-light.svg" alt="Emanuele Tech: 3D printing, digital innovation & AI, electric vehicles" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-terminal-dark.svg" />
+  <img src="assets/banner-terminal-light.svg" alt="Emanuele Tech: 3D printing, digital innovation & AI, electric vehicles" width="100%" />
 </picture>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00AE42&center=true&vCenter=true&width=640&lines=3D+printing+creator+from+Rome;Open-source+tools+for+makers;Telegram+bots+%26+automation;Tech+writer+for+iSpazio+%26+Teslers.it" alt="Typing intro" />
-</p>
 
 <p align="center">
   <a href="https://www.instagram.com/emanuele_tech"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
@@ -29,7 +25,6 @@ const emanuele = {
   building: ["open-source maker tools", "Telegram bots", "3D-printed automata"],
   printing: "Bambu Lab · MakerWorld creator",
   writing:  ["iSpazio", "Teslers.it"],
-  collabs:  "emanuele_esposito@me.com",
 };
 ```
 
