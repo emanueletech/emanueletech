@@ -30,7 +30,7 @@ jobs:
       - name: Latest videos, stats card + printed contribution graph
         run: node scripts/update.mjs
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
 
       - name: Commit changes
         run: |
