@@ -50,6 +50,10 @@ Every contributor is credited by name in the app and **gets the Pro version for 
 
 #### 🤖 Telegram & automation
 
+**[pari](https://github.com/emanueletech/pari)** — split group expenses without leaving Telegram<br/>
+<a href="https://t.me/PariCassaBot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)<br/>
+A Telegram Mini App for shared expenses: trips, home, couples, teams. Add an expense and the group gets a message, see who owes whom, and settle up in one tap with PayPal or Revolut. 6 languages, runs on Cloudflare Workers + D1.
+
 **[telegram-ai-secretary](https://github.com/emanueletech/telegram-ai-secretary)** — AI secretary for Telegram<br/>
 ![Stars](https://img.shields.io/github/stars/emanueletech/telegram-ai-secretary?style=flat-square&color=00AE42) ![Python](https://img.shields.io/badge/Python_3.12-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Voice](https://img.shields.io/badge/voice-on--device-2EE66B?style=flat-square)<br/>
 Answers your Telegram DMs in your name while you're busy: it knows your business, replies in the sender's language and tone, transcribes voice notes on your own machine and forwards you the chats that need a human. One Docker container on a NAS or VPS.

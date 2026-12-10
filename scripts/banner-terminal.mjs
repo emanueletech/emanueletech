@@ -15,7 +15,7 @@ const PROJECTS = [
   ['makerpulse', 'MakerWorld'],
   ['telegram-ai-secretary', 'Telegram bot'],
   ['santas-workshop', 'CyberBrick'],
-  ['xbox-mac', 'macOS'],
+  ['pari', 'Telegram Mini App'],
 ];
 const COMMAND = 'make things --open-source';
 

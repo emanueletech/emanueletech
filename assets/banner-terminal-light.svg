@@ -50,8 +50,8 @@
     </g>
     <g opacity="0"><animate attributeName="opacity" dur="9.42s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.4167;0.9368" values="0;1;0" />
       <text x="732" y="213" fill="#00AE42">✔</text>
-      <text x="750" y="213" fill="#e6edf3">xbox-mac</text>
-      <text x="957" y="213" fill="#8b949e">macOS</text>
+      <text x="750" y="213" fill="#e6edf3">pari</text>
+      <text x="957" y="213" fill="#8b949e">Telegram Mini App</text>
     </g>
     <g opacity="0"><animate attributeName="opacity" dur="9.42s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.4591;0.9368" values="0;1;0" /><text x="732" y="238" fill="#00AE42">$</text></g>
     <rect x="750" y="76" width="9" height="17" fill="#00AE42"><animate attributeName="x" dur="9.42s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.0589;0.0648;0.0706;0.0764;0.0823;0.0881;0.0939;0.0998;0.1056;0.1115;0.1173;0.1231;0.129;0.1348;0.1407;0.1465;0.1523;0.1582;0.164;0.1699;0.1757;0.1815;0.1874;0.1932;0.199;0.4591" values="750;761;770;779;788;797;806;815;824;833;842;851;860;869;878;887;896;905;914;923;932;941;950;959;968;977;750" /><animate attributeName="y" dur="9.42s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.4591" values="76;226" />
