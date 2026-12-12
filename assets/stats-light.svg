@@ -36,38 +36,38 @@
     <g transform="translate(25, 166)" class="fade" style="animation-delay:480ms">
       <text class="icon" x="0" y="0">▲</text>
       <text class="label" x="22" y="0">Contributions (1y)</text>
-      <text class="val" x="215" y="0" text-anchor="end">1512</text>
+      <text class="val" x="215" y="0" text-anchor="end">1515</text>
     </g>
   <line x1="262" y1="22" x2="262" y2="185" stroke="#d0d7de" />
   <g transform="translate(285, 52)">
     <clipPath id="bar"><rect width="210" height="8" rx="4" /></clipPath>
     <rect width="210" height="8" rx="4" fill="#eaeef2" />
-    <g clip-path="url(#bar)"><rect x="0.0" y="0" width="74.2" height="8" fill="#f1e05a" /><rect x="74.2" y="0" width="56.6" height="8" fill="#3178c6" /><rect x="130.7" y="0" width="41.7" height="8" fill="#F05138" /><rect x="172.4" y="0" width="18.2" height="8" fill="#3572A5" /><rect x="190.5" y="0" width="7.6" height="8" fill="#663399" /></g>
+    <g clip-path="url(#bar)"><rect x="0.0" y="0" width="72.6" height="8" fill="#f1e05a" /><rect x="72.6" y="0" width="59.5" height="8" fill="#3178c6" /><rect x="132.1" y="0" width="40.8" height="8" fill="#F05138" /><rect x="172.9" y="0" width="17.8" height="8" fill="#3572A5" /><rect x="190.6" y="0" width="7.7" height="8" fill="#663399" /></g>
     
     <g transform="translate(0, 30)" class="fade" style="animation-delay:300ms">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a" />
       <text class="label" x="16" y="0">JavaScript</text>
-      <text class="muted" x="210" y="0" text-anchor="end">35.3%</text>
+      <text class="muted" x="210" y="0" text-anchor="end">34.6%</text>
     </g>
     <g transform="translate(0, 52)" class="fade" style="animation-delay:420ms">
       <circle cx="5" cy="-4" r="5" fill="#3178c6" />
       <text class="label" x="16" y="0">TypeScript</text>
-      <text class="muted" x="210" y="0" text-anchor="end">26.9%</text>
+      <text class="muted" x="210" y="0" text-anchor="end">28.3%</text>
     </g>
     <g transform="translate(0, 74)" class="fade" style="animation-delay:540ms">
       <circle cx="5" cy="-4" r="5" fill="#F05138" />
       <text class="label" x="16" y="0">Swift</text>
-      <text class="muted" x="210" y="0" text-anchor="end">19.8%</text>
+      <text class="muted" x="210" y="0" text-anchor="end">19.4%</text>
     </g>
     <g transform="translate(0, 96)" class="fade" style="animation-delay:660ms">
       <circle cx="5" cy="-4" r="5" fill="#3572A5" />
       <text class="label" x="16" y="0">Python</text>
-      <text class="muted" x="210" y="0" text-anchor="end">8.6%</text>
+      <text class="muted" x="210" y="0" text-anchor="end">8.5%</text>
     </g>
     <g transform="translate(0, 118)" class="fade" style="animation-delay:780ms">
       <circle cx="5" cy="-4" r="5" fill="#663399" />
       <text class="label" x="16" y="0">CSS</text>
-      <text class="muted" x="210" y="0" text-anchor="end">3.6%</text>
+      <text class="muted" x="210" y="0" text-anchor="end">3.7%</text>
     </g>
   </g>
 </svg>
