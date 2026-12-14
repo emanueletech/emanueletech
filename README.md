@@ -93,12 +93,12 @@ One click to split a Philips 499P9H ultrawide between a Mac and an Xbox, give it
 
 <!-- YOUTUBE:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=qQPWqdvojK8" title="3D-Printing Candy Cane Spiral Drop - Christmas Fidget Toy"><img src="assets/videos/qQPWqdvojK8-0dc9c2a3.svg" width="32%" alt="3D-Printing Candy Cane Spiral Drop - Christmas Fidget Toy" /></a>
 <a href="https://www.youtube.com/watch?v=uRDJoLweXqA" title="3D-Printing Starship Rocket Lamp"><img src="assets/videos/uRDJoLweXqA-1548da60.svg" width="32%" alt="3D-Printing Starship Rocket Lamp" /></a>
 <a href="https://www.youtube.com/watch?v=s3I3fowMpR8" title="3D-Printing Santa's Chimney Advent Calendar"><img src="assets/videos/s3I3fowMpR8-dc1786d0.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar" /></a>
 <a href="https://www.youtube.com/watch?v=sGTq9oJeBl0" title="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅"><img src="assets/videos/sGTq9oJeBl0-47dafe2b.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅" /></a>
 <a href="https://www.youtube.com/watch?v=XmxLMYnBtiM" title="3D-Printing Animated Santa's Workshop Diorama"><img src="assets/videos/XmxLMYnBtiM-5ac97374.svg" width="32%" alt="3D-Printing Animated Santa's Workshop Diorama" /></a>
 <a href="https://www.youtube.com/watch?v=pzDiji6TK0Q" title="3D-Printing Santa's Workshop – Assembly Animation 🎅"><img src="assets/videos/pzDiji6TK0Q-6ba12148.svg" width="32%" alt="3D-Printing Santa's Workshop – Assembly Animation 🎅" /></a>
-<a href="https://www.youtube.com/watch?v=425NOxXyOL4" title="3D-Printing Flexi Snowflake"><img src="assets/videos/425NOxXyOL4-6120cdb6.svg" width="32%" alt="3D-Printing Flexi Snowflake" /></a>
 </p>
 <!-- YOUTUBE:END -->
 
@@ -107,7 +107,7 @@ One click to split a Philips 499P9H ultrawide between a Mac and an Xbox, give it
 I run **Teslers.it**, an Italian news site about Tesla and electric vehicles.
 
 <!-- TESLERS:START -->
-<p align="center"><a href="https://www.teslers.it/16341/tesla-trip-planner-video-ricarica-supercharger" title="Tesla Trip Planner, il video ufficiale per i viaggi delle feste: così l’auto sceglie le soste di ricarica al posto vostro"><img src="assets/teslers/16341-e0c8ca9a.svg" width="33%" alt="Tesla Trip Planner, il video ufficiale per i viaggi delle feste: così l’auto sceglie le soste di ricarica al posto vostro" /></a><a href="https://www.teslers.it/16203/tesla-holiday-update-2026-novita-nascoste" title="Tesla Holiday Update 2026, le novità che Tesla non ha annunciato: c’è anche la sorpresa che i proprietari di Model S e X aspettavano da anni"><img src="assets/teslers/16203-102ad936.svg" width="33%" alt="Tesla Holiday Update 2026, le novità che Tesla non ha annunciato: c’è anche la sorpresa che i proprietari di Model S e X aspettavano da anni" /></a><a href="https://www.teslers.it/16351/tesla-holiday-update-2026-novita-dettaglio" title="Tesla Holiday Update 2026, tutte le novità nel dettaglio: cosa arriva davvero sulle auto italiane (e cosa resta escluso)"><img src="assets/teslers/16351-aa673a4d.svg" width="33%" alt="Tesla Holiday Update 2026, tutte le novità nel dettaglio: cosa arriva davvero sulle auto italiane (e cosa resta escluso)" /></a></p>
+<p align="center"><a href="https://www.teslers.it/16401/tesla-ai4-robotaxi-musk-cybercab-costo-per-miglio" title="Tesla AI4, Musk apre il Robotaxi a tutte le auto prodotte: ma allora a cosa serve il Cybercab?"><img src="assets/teslers/16401-ec1b6990.svg" width="33%" alt="Tesla AI4, Musk apre il Robotaxi a tutte le auto prodotte: ma allora a cosa serve il Cybercab?" /></a><a href="https://www.teslers.it/16396/tesla-cybercab-giga-berlin-grunheide-produzione" title="Tesla Cybercab, a Giga Berlin si prepara il terreno per la nuova fabbrica: entro dicembre la mossa decisiva"><img src="assets/teslers/16396-2bf8cf48.svg" width="33%" alt="Tesla Cybercab, a Giga Berlin si prepara il terreno per la nuova fabbrica: entro dicembre la mossa decisiva" /></a><a href="https://www.teslers.it/16383/tesla-cybercab-miami-attese-flotta-300" title="Tesla Cybercab a Miami, attese fino ad un’ora per salire a bordo: ma la risposta di Tesla è già in arrivo"><img src="assets/teslers/16383-f54a8656.svg" width="33%" alt="Tesla Cybercab a Miami, attese fino ad un’ora per salire a bordo: ma la risposta di Tesla è già in arrivo" /></a></p>
 <!-- TESLERS:END -->
 
 ### 🧰 Tech stack
