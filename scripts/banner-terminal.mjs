@@ -16,11 +16,12 @@ const PROJECTS = [
   ['telegram-ai-secretary', 'Telegram bot'],
   ['santas-workshop', 'CyberBrick'],
   ['pari', 'Telegram Mini App'],
+  ['caricaqui', 'EV chargers map'],
 ];
 const COMMAND = 'make things --open-source';
 
 const TX = 712, TY = 30, TW = 448, TH = 220;            // terminal window
-const PAD = 20, LINE = 25, FONT = 15, CHAR = FONT * 0.6;
+const PAD = 20, LINE = 22, FONT = 15, CHAR = FONT * 0.6;
 const T_TYPE0 = 0.5, PER_CHAR = 0.055;
 const T_TYPED = T_TYPE0 + COMMAND.length * PER_CHAR;
 const T_LINE0 = T_TYPED + 0.45, PER_LINE = 0.4;
