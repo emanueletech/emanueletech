@@ -97,12 +97,12 @@ One click to split a Philips 499P9H ultrawide between a Mac and an Xbox, give it
 
 <!-- YOUTUBE:START -->
 <p align="center">
+<a href="https://www.youtube.com/watch?v=U4gcMx7cwGI" title="3D-Printing Color Wheel Spinning Top"><img src="assets/videos/U4gcMx7cwGI-5e5dad7a.svg" width="32%" alt="3D-Printing Color Wheel Spinning Top" /></a>
 <a href="https://www.youtube.com/watch?v=qQPWqdvojK8" title="3D-Printing Candy Cane Spiral Drop - Christmas Fidget Toy"><img src="assets/videos/qQPWqdvojK8-0dc9c2a3.svg" width="32%" alt="3D-Printing Candy Cane Spiral Drop - Christmas Fidget Toy" /></a>
 <a href="https://www.youtube.com/watch?v=uRDJoLweXqA" title="3D-Printing Starship Rocket Lamp"><img src="assets/videos/uRDJoLweXqA-1548da60.svg" width="32%" alt="3D-Printing Starship Rocket Lamp" /></a>
 <a href="https://www.youtube.com/watch?v=s3I3fowMpR8" title="3D-Printing Santa's Chimney Advent Calendar"><img src="assets/videos/s3I3fowMpR8-dc1786d0.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar" /></a>
 <a href="https://www.youtube.com/watch?v=sGTq9oJeBl0" title="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅"><img src="assets/videos/sGTq9oJeBl0-47dafe2b.svg" width="32%" alt="3D-Printing Santa's Chimney Advent Calendar – Assembly Animation 🎅" /></a>
 <a href="https://www.youtube.com/watch?v=XmxLMYnBtiM" title="3D-Printing Animated Santa's Workshop Diorama"><img src="assets/videos/XmxLMYnBtiM-5ac97374.svg" width="32%" alt="3D-Printing Animated Santa's Workshop Diorama" /></a>
-<a href="https://www.youtube.com/watch?v=pzDiji6TK0Q" title="3D-Printing Santa's Workshop – Assembly Animation 🎅"><img src="assets/videos/pzDiji6TK0Q-6ba12148.svg" width="32%" alt="3D-Printing Santa's Workshop – Assembly Animation 🎅" /></a>
 </p>
 <!-- YOUTUBE:END -->
 
@@ -111,7 +111,7 @@ One click to split a Philips 499P9H ultrawide between a Mac and an Xbox, give it
 I run **Teslers.it**, an Italian news site about Tesla and electric vehicles.
 
 <!-- TESLERS:START -->
-<p align="center"><a href="https://www.teslers.it/16718/tesla-cybercab-prima-consegna-cliente-contratto-uso-personale" title="Tesla Cybercab, la prima consegna ad un cliente è questione di ore: ma il contratto del primo acquirente nasconde più di un vincolo"><img src="assets/teslers/16718-e40fc817.svg" width="33%" alt="Tesla Cybercab, la prima consegna ad un cliente è questione di ore: ma il contratto del primo acquirente nasconde più di un vincolo" /></a><a href="https://www.teslers.it/16713/tesla-assisted-driving-svizzera-primo-paese-fuori-ue" title="Tesla Assisted Driving arriva in Svizzera: è il primo Paese fuori dall’UE, ma per i Teslers italiani cosa cambia?"><img src="assets/teslers/16713-8443c47b.svg" width="33%" alt="Tesla Assisted Driving arriva in Svizzera: è il primo Paese fuori dall’UE, ma per i Teslers italiani cosa cambia?" /></a><a href="https://www.teslers.it/16185/tesla-assisted-driving-recensione" title="Tesla Assisted Driving: 1300 km tra nebbia fitta e contromano"><img src="assets/teslers/16185-17402e95.svg" width="33%" alt="Tesla Assisted Driving: 1300 km tra nebbia fitta e contromano" /></a></p>
+<p align="center"><a href="https://www.teslers.it/16731/tesla-assisted-driving-germania-via-libera-rollout" title="Tesla Assisted Driving, la Germania dice sì senza aspettare l’UE: il rollout parte adesso, ma non per tutte le auto"><img src="assets/teslers/16731-63bbf8c4.svg" width="33%" alt="Tesla Assisted Driving, la Germania dice sì senza aspettare l’UE: il rollout parte adesso, ma non per tutte le auto" /></a><a href="https://www.teslers.it/16726/tesla-model-3-model-y-vista-telecamera-posteriore-laterali-holiday-update" title="Tesla Model 3 e Model Y, la nuova vista delle telecamere posteriore e laterali sul display: come si attiva e perché ricorda la Cybercab"><img src="assets/teslers/16726-80aa0002.svg" width="33%" alt="Tesla Model 3 e Model Y, la nuova vista delle telecamere posteriore e laterali sul display: come si attiva e perché ricorda la Cybercab" /></a><a href="https://www.teslers.it/16718/tesla-cybercab-prima-consegna-cliente-contratto-uso-personale" title="Tesla Cybercab, la prima consegna ad un cliente è questione di ore: ma il contratto del primo acquirente nasconde più di un vincolo"><img src="assets/teslers/16718-e40fc817.svg" width="33%" alt="Tesla Cybercab, la prima consegna ad un cliente è questione di ore: ma il contratto del primo acquirente nasconde più di un vincolo" /></a></p>
 <!-- TESLERS:END -->
 
 ### 🧰 Tech stack
