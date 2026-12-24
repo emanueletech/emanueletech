@@ -16,7 +16,7 @@
     <g transform="translate(25, 62)" class="fade" style="animation-delay:0ms">
       <text class="icon" x="0" y="0">★</text>
       <text class="label" x="22" y="0">Stars</text>
-      <text class="val" x="215" y="0" text-anchor="end">4</text>
+      <text class="val" x="215" y="0" text-anchor="end">6</text>
     </g>
     <g transform="translate(25, 88)" class="fade" style="animation-delay:120ms">
       <text class="icon" x="0" y="0">⑂</text>
