@@ -22,7 +22,7 @@ const emanuele = {
   brand:    "Emanuele Tech",
   based:    "Rome, Italy 🇮🇹",
   topics:   ["3D printing", "digital & AI", "EVs"],
-  building: ["open-source maker tools", "Telegram bots", "3D-printed automata"],
+  building: ["open-source maker tools", "Telegram bots", "Home Assistant integrations", "3D-printed automata"],
   printing: "Bambu Lab · MakerWorld creator",
   writing:  ["iSpazio", "Teslers.it"],
 };
@@ -50,9 +50,9 @@ Every contributor is credited by name in the app and **gets the Pro version for 
 
 #### 🤖 Telegram & automation
 
-**[pari](https://github.com/emanueletech/pari)** — split group expenses without leaving Telegram<br/>
-<a href="https://t.me/PariCassaBot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)<br/>
-A Telegram Mini App for shared expenses: trips, home, couples, teams. Add an expense and the group gets a message, see who owes whom, and settle up in one tap with PayPal or Revolut. 6 languages, runs on Cloudflare Workers + D1.
+**[pari](https://github.com/emanueletech/pari)** — split group expenses on Telegram and WhatsApp<br/>
+<a href="https://t.me/PariCassaBot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a> <a href="https://pari.emanueletech.com"><img src="https://img.shields.io/badge/Open_on_the_web-1FA37A?style=flat-square" alt="Open on the web" /></a> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)<br/>
+A Telegram Mini App and web app for shared expenses: trips, home, couples, teams. Add an expense in two taps, see who owes whom, and settle up in one tap with PayPal or Revolut. No sign-up, 6 languages, runs on Cloudflare Workers + D1.
 
 **[caricaqui](https://github.com/emanueletech/caricaqui)** — EV charging stations in Italy, with their real status<br/>
 <a href="https://t.me/CaricaQuiBot"><img src="https://img.shields.io/badge/Open_in_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Open in Telegram" /></a> ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1](https://img.shields.io/badge/D1-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)<br/>
@@ -86,6 +86,16 @@ The tree lights up, the gift ring turns and the elf delivers the gifts. Assembly
 **[layer-shift](https://github.com/emanueletech/layer-shift)** 🎮 — my GitHub Game Off 2026 entry<br/>
 ![Phaser](https://img.shields.io/badge/Phaser_3-8B5CF6?style=flat-square) ![Game Off](https://img.shields.io/badge/GitHub_Game_Off-2026-181717?style=flat-square&logo=github)<br/>
 Night shift at the print farm: fix every 3D-printed layer using only the Shift keys.
+
+#### 🏠 Home Assistant
+
+**[tesla-charging-3d-card](https://github.com/emanueletech/tesla-charging-3d-card)** — your Tesla in 3D on the dashboard, plugged into the charger it's really using<br/>
+<a href="https://emanueletech.github.io/tesla-charging-3d-card/demo/"><img src="https://img.shields.io/badge/Live_demo-00AE42?style=flat-square" alt="Live demo" /></a> ![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white) ![HACS](https://img.shields.io/badge/HACS-41BDF5?style=flat-square&logo=homeassistantcommunitystore&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)<br/>
+Model Y or Model 3 with your paint and plate: plug in and the charge port opens, the right connector goes in and light runs along the cable. Superchargers, Wall Connector, Mobile Connector and third-party chargers, with battery, power and time left under the car.
+
+**[ha-netatmo-schedules](https://github.com/emanueletech/ha-netatmo-schedules)** — read and edit Netatmo heating schedules from Home Assistant<br/>
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white) ![HACS](https://img.shields.io/badge/HACS-41BDF5?style=flat-square&logo=homeassistantcommunitystore&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)<br/>
+The official integration can only switch schedules; this one edits them too, with a backup before every save. Blueprints make Comfort follow the weather, set Away when the house is empty and go back to schedule when someone is on the way home.
 
 #### 🖥️ Desk setup
 
