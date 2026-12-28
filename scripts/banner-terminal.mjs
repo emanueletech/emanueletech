@@ -17,11 +17,13 @@ const PROJECTS = [
   ['santas-workshop', 'CyberBrick'],
   ['pari', 'Telegram Mini App'],
   ['caricaqui', 'EV chargers map'],
+  ['tesla-charging-3d-card', 'Home Assistant'],
+  ['ha-netatmo-schedules', 'Home Assistant'],
 ];
 const COMMAND = 'make things --open-source';
 
-const TX = 712, TY = 30, TW = 448, TH = 220;            // terminal window
-const PAD = 20, LINE = 22, FONT = 15, CHAR = FONT * 0.6;
+const TX = 712, TY = 22, TW = 448, TH = 236;            // terminal window
+const PAD = 20, LINE = 18, FONT = 14, CHAR = FONT * 0.6;
 const T_TYPE0 = 0.5, PER_CHAR = 0.055;
 const T_TYPED = T_TYPE0 + COMMAND.length * PER_CHAR;
 const T_LINE0 = T_TYPED + 0.45, PER_LINE = 0.4;
@@ -41,8 +43,8 @@ function typing() {
 
 function banner(theme) {
   const t = THEMES[theme];
-  const mono = `font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="${FONT}"`;
-  const x0 = TX + PAD, y0 = TY + 30 + 28;
+  const mono = `class="mono" font-size="${FONT}"`;
+  const x0 = TX + PAD, y0 = TY + 30 + 23;
   const cmdX = x0 + 2 * CHAR;
   const nameW = Math.max(...PROJECTS.map(([n]) => n.length)) + 2;
   const lines = PROJECTS.map(([name, tag], i) => `
@@ -61,10 +63,10 @@ function banner(theme) {
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${t.bg1}" /><stop offset="1" stop-color="${t.bg2}" /></linearGradient>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="${t.grid}" stroke-width="1" /></pattern>
-    <clipPath id="typed"><rect x="${cmdX}" y="${y0 - FONT - 2}" width="0" height="${LINE}">${typing()}</rect></clipPath>
+    <clipPath id="typed"><rect x="${cmdX}" y="${y0 - FONT - 2}" width="0" height="${LINE + 4}">${typing()}</rect></clipPath>
     <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-opacity="0.25" /></filter>
   </defs>
-  <style>text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }</style>
+  <style>text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; } .mono text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }</style>
   <rect width="1200" height="280" rx="14" fill="url(#bg)" />
   <rect width="1200" height="280" rx="14" fill="url(#grid)" opacity="0.6" />
 
@@ -84,7 +86,7 @@ function banner(theme) {
 
   <g ${mono}>
     <text x="${x0}" y="${y0}" fill="${t.accent}">$</text>
-    <text x="${cmdX}" y="${y0}" fill="${t.text}" clip-path="url(#typed)">${COMMAND}</text>
+    <text x="${cmdX}" y="${y0}" fill="${t.text}" textLength="${(COMMAND.length * CHAR).toFixed(1)}" clip-path="url(#typed)">${COMMAND}</text>
     ${lines}
     <g opacity="0">${showFrom(T_DONE)}<text x="${x0}" y="${lastY}" fill="${t.accent}">$</text></g>
     <rect x="${cmdX}" y="${y0 - FONT + 3}" width="${CHAR}" height="${FONT + 2}" fill="${t.accent}">${cursorX}${cursorY}
